@@ -60,9 +60,21 @@
     "type": "Administration centrale"
   },
   {
+    "id": "65a5533ed45dd6c0abf38d0e",
+    "name": "Référentiel National des Bâtiments",
+    "slug": "referentiel-national-des-batiments",
+    "type": "Administration centrale"
+  },
+  {
     "id": "534fffafa3a7292c64a78103",
     "name": "Shom",
     "slug": "shom",
     "type": "EPA"
+  },
+  {
+    "id": "534fffb2a3a7292c64a78123",
+    "name": "Système d'Information sur l'Eau",
+    "slug": "systeme-d-information-sur-l-eau",
+    "type": "Autre"
   }
 ]
