@@ -1,5 +1,5 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Thu Dec  3 05:41:07 2026.
+Starting at Fri Dec  4 06:29:14 2026.
 Processing universe topic 'univers-sieau'.
 Warning: Invalid grist entry: Identifiant=None, Type=, Action=inclure
 Found 5 entries in grist.
@@ -17,4 +17,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/ecospheres-sieau-demo/organizations-dataservices.json with 1 entries...
-Done at Thu Dec  3 05:41:12 2026 in 5 seconds.
+Done at Fri Dec  4 06:29:20 2026 in 6 seconds.
