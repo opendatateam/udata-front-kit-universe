@@ -1,5 +1,5 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Fri Dec  4 06:29:37 2026.
+Starting at Sat Dec  5 14:51:44 2026.
 Processing universe topic 'univers-simm'.
 Found 2 entries in grist.
 Found 561 datasets matching the upcoming universe.
@@ -14,4 +14,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/ecospheres-simm-demo/organizations-dataservices.json with 2 entries...
-Done at Fri Dec  4 06:29:43 2026 in 6 seconds.
+Done at Sat Dec  5 14:51:49 2026 in 6 seconds.
