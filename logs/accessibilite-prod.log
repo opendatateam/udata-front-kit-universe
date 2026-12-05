@@ -1,5 +1,5 @@
 API for https://www.data.gouv.fr ready.
-Starting at Fri Dec  4 06:17:34 2026.
+Starting at Sat Dec  5 14:39:38 2026.
 Processing universe topic 'univers-accessibilite'.
 Found 610 entries in grist.
 Error: unknown Dataset 61c2a3122b6082ac4d8b8e9e
@@ -21,4 +21,4 @@ Updating topic:
 Generating output file dist/accessibilite-prod/organizations-dataservices.json with 0 entries...
 Found 9 bouquets with the universe tag.
 Generating output file dist/accessibilite-prod/organizations-bouquets.json with 1 entries...
-Done at Fri Dec  4 06:18:51 2026 in 77 seconds.
+Done at Sat Dec  5 14:41:12 2026 in 94 seconds.
