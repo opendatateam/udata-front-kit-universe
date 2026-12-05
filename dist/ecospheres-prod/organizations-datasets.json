@@ -162,6 +162,12 @@
     "type": "API ou AAI"
   },
   {
+    "id": "688c85f68daa30e04da1af42",
+    "name": "Conservatoire botanique national des Hauts-de-France",
+    "slug": "conservatoire-botanique-national-des-hauts-de-france",
+    "type": "Association"
+  },
+  {
     "id": "646b7187b50b2a93b1ae3d45",
     "name": "data.gouv.fr",
     "slug": "data-gouv-fr",
@@ -1036,6 +1042,12 @@
     "name": "Parc & Géoparc Normandie-Maine",
     "slug": "parc-geoparc-normandie-maine",
     "type": "Syndicat mixte ouvert"
+  },
+  {
+    "id": "6abfcacd6052394ad2b6709f",
+    "name": "Parc amazonien de Guyane",
+    "slug": "parc-amazonien-de-guyane",
+    "type": "EPA"
   },
   {
     "id": "5f898bdf254e86297006ef0c",
