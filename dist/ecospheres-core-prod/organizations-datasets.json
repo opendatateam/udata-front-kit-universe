@@ -18,6 +18,12 @@
     "type": "EPA"
   },
   {
+    "id": "688c85f68daa30e04da1af42",
+    "name": "Conservatoire botanique national des Hauts-de-France",
+    "slug": "conservatoire-botanique-national-des-hauts-de-france",
+    "type": "Association"
+  },
+  {
     "id": "5bf7f6a3634f413588391745",
     "name": "DataGrandEst",
     "slug": "datagrandest",
