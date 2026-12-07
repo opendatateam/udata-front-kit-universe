@@ -173,8 +173,9 @@ class DatagouvApi:
     def get_object[T: Addressable](self, id_or_slug: str, object_class: type[T]) -> T | None:
         url = f"{self.base_url}/api/1/{object_class.namespace()}/{id_or_slug}/"
         r = session.get(url)
-        if not r.ok:
+        if r.status_code == 404:
             return None
+        r.raise_for_status()
         return dacite.from_dict(object_class, r.json())
 
     def get_organization(self, id_or_slug: str) -> Organization | None:
