@@ -1,12 +1,12 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Sun Dec  6 14:50:10 2026.
+Starting at Mon Dec  7 17:42:55 2026.
 Processing universe topic 'univers-ecospheres'.
 Found 179 entries in grist.
-Found 28811 datasets matching the upcoming universe.
-Found 28813 datasets currently in the universe.
+Found 28815 datasets matching the upcoming universe.
+Found 28811 datasets currently in the universe.
 Updating topic:
-- Adding 3 datasets...
-- Deleting 5 datasets...
+- Adding 5 datasets...
+- Deleting 1 datasets...
 Generating output file dist/ecospheres-demo/organizations-datasets.json with 171 entries...
 Found 358 dataservices matching the upcoming universe.
 Found 358 dataservices currently in the universe.
@@ -16,4 +16,4 @@ Updating topic:
 Generating output file dist/ecospheres-demo/organizations-dataservices.json with 25 entries...
 Found 21 bouquets with the universe tag.
 Generating output file dist/ecospheres-demo/organizations-bouquets.json with 18 entries...
-Done at Sun Dec  6 14:54:54 2026 in 284 seconds.
+Done at Mon Dec  7 17:46:30 2026 in 215 seconds.
