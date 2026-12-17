@@ -804,6 +804,12 @@
     "type": null
   },
   {
+    "id": "534fff7aa3a7292c64a77e0c",
+    "name": "Métropole de Lyon",
+    "slug": "grand-lyon",
+    "type": "Collectivité"
+  },
+  {
     "id": "534fff8fa3a7292c64a77f3d",
     "name": "Ministère de la Cohésion des territoires",
     "slug": "ministere-de-l-egalite-des-territoires-et-du-logement",
@@ -960,10 +966,16 @@
     "type": null
   },
   {
+    "id": "5a153f5688ee3829e2fbf39f",
+    "name": "Région Occitanie / Pyrénées Méditerranée",
+    "slug": "region-occitanie",
+    "type": null
+  },
+  {
     "id": "534fffa8a3a7292c64a780d2",
     "name": "Région Provence-Alpes-Côte-d'Azur",
     "slug": "region-provence-alpes-cote-dazur",
-    "type": null
+    "type": "Collectivité"
   },
   {
     "id": "55f03e1088ee384bc1a46ec1",
