@@ -1,15 +1,15 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Sat Dec 19 10:56:50 2026.
+Starting at Sun Dec 20 11:02:48 2026.
 Processing universe topic 'univers-accessibilite'.
 Found 342 entries in grist.
 Error: unknown Dataset 61c2a3122b6082ac4d8b8e9e
 Error: unknown Dataset 616585e9be630d3f91e78567
 Error: unknown Dataset 668b9b0c52b30ac297f2d341
 Found 339 datasets matching the upcoming universe.
-Found 597 datasets currently in the universe.
+Found 339 datasets currently in the universe.
 Updating topic:
-- Adding 9 datasets...
-- Deleting 267 datasets...
+- Adding 0 datasets...
+- Deleting 0 datasets...
 Generating output file dist/accessibilite-demo/organizations-datasets.json with 166 entries...
 Found 0 dataservices matching the upcoming universe.
 Found 0 dataservices currently in the universe.
@@ -19,4 +19,4 @@ Updating topic:
 Generating output file dist/accessibilite-demo/organizations-dataservices.json with 0 entries...
 Found 9 bouquets with the universe tag.
 Generating output file dist/accessibilite-demo/organizations-bouquets.json with 1 entries...
-Done at Sat Dec 19 10:58:47 2026 in 118 seconds.
+Done at Sun Dec 20 11:03:41 2026 in 54 seconds.
