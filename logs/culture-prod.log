@@ -1,5 +1,5 @@
 API for https://www.data.gouv.fr ready.
-Starting at Sun Dec 20 11:07:32 2026.
+Starting at Mon Dec 21 13:31:00 2026.
 Processing universe topic 'univers-culture'.
 Found 22 entries in grist.
 Found 989 datasets matching the upcoming universe.
@@ -14,4 +14,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/culture-prod/organizations-dataservices.json with 5 entries...
-Done at Sun Dec 20 11:07:58 2026 in 26 seconds.
+Done at Mon Dec 21 13:31:25 2026 in 25 seconds.
