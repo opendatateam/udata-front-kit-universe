@@ -1,5 +1,5 @@
 API for https://www.data.gouv.fr ready.
-Starting at Mon Dec 21 13:30:23 2026.
+Starting at Tue Dec 22 12:58:51 2026.
 Processing universe topic 'univers-ministere-culture-etablissements'.
 Found 17 entries in grist.
 Found 266 datasets matching the upcoming universe.
@@ -14,4 +14,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/culture-ministereetab-prod/organizations-dataservices.json with 2 entries...
-Done at Mon Dec 21 13:30:38 2026 in 15 seconds.
+Done at Tue Dec 22 12:59:05 2026 in 15 seconds.
