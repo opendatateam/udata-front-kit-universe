@@ -1,5 +1,5 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Fri Dec 25 12:43:37 2026.
+Starting at Sat Dec 26 12:05:32 2026.
 Processing universe topic 'univers-sieau'.
 Found 5 entries in grist.
 Error: unknown Organization 6a7d9c1679e4fdba84cde78d
@@ -16,4 +16,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/ecospheres-sieau-demo/organizations-dataservices.json with 1 entries...
-Done at Fri Dec 25 12:43:42 2026 in 5 seconds.
+Done at Sat Dec 26 12:05:37 2026 in 6 seconds.
