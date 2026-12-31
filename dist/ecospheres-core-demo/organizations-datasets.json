@@ -18,6 +18,12 @@
     "type": null
   },
   {
+    "id": "5c812a16634f416583ed1876",
+    "name": "Cerema",
+    "slug": "cerema",
+    "type": null
+  },
+  {
     "id": "5bf7f6a3634f413588391745",
     "name": "DataGrandEst",
     "slug": "datagrandest",
@@ -654,6 +660,12 @@
     "type": null
   },
   {
+    "id": "54f461f8c751df0f88882844",
+    "name": "Institut français de recherche pour l'exploitation de la mer (IFREMER)",
+    "slug": "institut-francais-de-recherche-pour-lexploitation-de-la-mer",
+    "type": null
+  },
+  {
     "id": "534fff80a3a7292c64a77e41",
     "name": "Institut national de l'information géographique et forestière",
     "slug": "institut-national-de-linformation-geographique-et-forestiere",
@@ -684,9 +696,33 @@
     "type": null
   },
   {
+    "id": "5d7f937b8b4c4165718fbff1",
+    "name": "Office Français de la Biodiversité",
+    "slug": "office-francais-de-la-biodiversite",
+    "type": null
+  },
+  {
+    "id": "6af3198fc0310b35b8b33ddc",
+    "name": "Service d'administration nationale des données et référentiels sur l'eau",
+    "slug": "service-dadministration-nationale-des-donnees-et-referentiels-sur-leau",
+    "type": null
+  },
+  {
     "id": "534fffafa3a7292c64a78103",
     "name": "Shom",
     "slug": "shom",
+    "type": null
+  },
+  {
+    "id": "534fffafa3a7292c64a78103",
+    "name": "Shom",
+    "slug": "shom",
+    "type": null
+  },
+  {
+    "id": "534fffb2a3a7292c64a78123",
+    "name": "Système d'Information sur l'Eau",
+    "slug": "systeme-d-information-sur-l-eau",
     "type": null
   }
 ]
