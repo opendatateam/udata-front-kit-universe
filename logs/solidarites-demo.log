@@ -1,5 +1,5 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Thu Dec 31 13:47:23 2026.
+Starting at Fri Jan  1 14:18:45 2027.
 Processing universe topic 'univers-solidarites'.
 Found 158 entries in grist.
 Found 410 datasets matching the upcoming universe.
@@ -14,4 +14,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/solidarites-demo/organizations-dataservices.json with 2 entries...
-Done at Thu Dec 31 13:47:56 2026 in 33 seconds.
+Done at Fri Jan  1 14:19:11 2027 in 26 seconds.
