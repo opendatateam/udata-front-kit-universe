@@ -1,5 +1,5 @@
 API for https://demo.data.gouv.fr ready.
-Starting at Fri Jan  1 14:06:08 2027.
+Starting at Sat Jan  2 12:46:15 2027.
 Processing universe topic 'univers-simm'.
 Warning: Invalid grist entry: Identifiant=None, Type=, Action=
 Warning: Invalid grist entry: Identifiant=None, Type=, Action=
@@ -127,4 +127,4 @@ Updating topic:
 - Adding 0 dataservices...
 - Deleting 0 dataservices...
 Generating output file dist/ecospheres-simm-demo/organizations-dataservices.json with 0 entries...
-Done at Fri Jan  1 14:06:35 2027 in 27 seconds.
+Done at Sat Jan  2 12:46:50 2027 in 35 seconds.
